@@ -6,3 +6,5 @@ A) This project will make the assumption that the jamb is 2 dimensional and alwa
 
 b) Keep in mind that the jamb itself is 2 dimensional, but the obstructions live in a 3 dimensional world.
   1) The obstruction lives in a 3 dimensional world, but the obstruction itself may only need to be 2 dimensional.  If it becomes an obstruction, it doesn't matter for how log after that is remains an obstruction.
+
+C) The material of the jamb should also be known.  The material defines the method of product attachment, which may also define the dimensional requirements of the product.
