@@ -1,0 +1,8 @@
+In reality, jambs can take any 3 dimensional shape.  
+
+A) This project will make the assumption that the jamb is 2 dimensional and always a rectangle, except:
+  1) The bottom line, the sill or the ground, can be sloped.  
+    i) The sloped sill may not be common, but let's try to handle it anyway.
+
+b) Keep in mind that the jamb itself is 2 dimensional, but the obstructions live in a 3 dimensional world.
+  1) The obstruction lives in a 3 dimensional world, but the obstruction itself may only need to be 2 dimensional.  If it becomes an obstruction, it doesn't matter for how log after that is remains an obstruction.
