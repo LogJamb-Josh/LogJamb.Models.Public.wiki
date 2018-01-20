@@ -1,0 +1,1 @@
+The goal of this repository is to create a data model of a real world physical jamb that allows an engineer or AI to create or select a product that works with the jamb.
