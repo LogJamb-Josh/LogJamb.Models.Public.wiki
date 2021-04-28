@@ -8,17 +8,15 @@ The combinations would be:
 * Inner Upper Left
 * Inner Upper Middle
 * Inner Upper Right
-
 ***
-
 * Inner Central Left
 * Inner Central Middle
 * Inner Central Right
-
+***
 * Inner Lower Left
 * Inner Lower Middle
 * Inner Lower Right
-
+***
 * Outer Upper Left
 * Outer Upper Middle
 * Outer Upper Right
@@ -26,7 +24,7 @@ The combinations would be:
 * Outer Central Left
 * Outer Central Middle
 * Outer Central Right
-
+***
 * Outer Lower Left
 * Outer Lower Middle
 * Outer Lower Right
